@@ -1,0 +1,17 @@
+{
+  "APP_BASE_URL": "https://krystalnews.premiumtesh.com",
+  "API_DATA_PREFIX": "/api-data",
+  "API_IDENTITY_PREFIX": "/api-identity",
+  "LOGO_PREFIX": "",
+  "SERVER_DATE_FORMAT": "YYYY-MM-DDTHH:mm:ss",
+  "APP_HEALTH_URL": "/health",
+  "AUTH_ENDPOINTS": {
+    "endpoints": {
+      "authorization": "https://krystalnews.premiumtesh.com/identity/connect/authorize",
+      "token": "https://krystalnews.premiumtesh.com/identity/connect/token",
+      "userInfo": "https://krystalnews.premiumtesh.com/identity/connect/userinfo",
+      "logout": "https://krystalnews.premiumtesh.com/identity/connect/endsession"
+    },
+    "logoutRedirectUri": "https://krystalnews.premiumtesh.com/signed-out"
+  }
+}

@@ -1,0 +1,149 @@
+body {
+  height: 95vh;
+}
+body .container {
+  height: 100%;
+}
+.login-page {
+  height: 85%;
+}
+.login-page > .page-header {
+  text-align: center;
+  color: white;
+}
+.login-page > .page-header span {
+  font-size: 2.5rem;
+}
+.login-page > .page-header div {
+  font-size: 1.5rem;
+}
+.login-page > .page-header > .row div.text-right {
+  margin: auto;
+}
+.login-page > .page-header > .row label {
+  display: none;
+}
+.login-page > .page-header > .row select {
+  color: white;
+  background: #24143f;
+  border-radius: 40px;
+}
+.login-page .card .card-header {
+  color: #5e5288;
+  text-align: center;
+}
+.login-page .card {
+  background-color: transparent;
+  border: none;
+}
+.login-page .card .card-body input {
+  color: white;
+  background: #24143f;
+  border-radius: 40px;
+  border: none;
+}
+.login-page .card .card-body .input-group-prepend {
+  display: none;
+}
+.login-remember {
+  margin-left: 15px;
+}
+.login-remember > div.row > label.switch {
+  margin-left: 25px;
+}
+input:checked + .slider {
+  background-color: #9816f4;
+}
+.login-remember > .row > .switch + div {
+  margin: auto 12px;
+  color: #5e5288;
+}
+.btn-primary {
+  background-color: #9816f4;
+  border: none;
+  border-radius: 60px;
+}
+.btn-primary:hover {
+  background-color: #7668a4;
+}
+@media screen and (max-width: 576px) {
+  .login-page > .page-header > .row div.form-group {
+    margin-right: 30px;
+  }
+}
+.login-remember .switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+}
+
+/* Hide default HTML checkbox */
+.login-remember .switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.login-remember .slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.1);
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+  height: 20px;
+}
+
+.login-remember .slider:before {
+  position: absolute;
+  content: "";
+  height: 15px;
+  width: 15px;
+  left: 4px;
+  top: 2px;
+  background-color: white;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.login-remember input:checked + .slider:before {
+  -webkit-transform: translateX(16px);
+  -ms-transform: translateX(16px);
+  transform: translateX(16px);
+}
+
+/* Rounded sliders */
+.login-remember .slider.round {
+  border-radius: 34px;
+}
+
+.login-remember .slider.round:before {
+  border-radius: 50%;
+}
+
+.login-footer {
+  margin-left: 30px;
+}
+
+input.form-control:-webkit-autofill,
+input.form-control:-webkit-autofill:hover,
+input.form-control:-webkit-autofill:focus {
+  box-shadow: 0 0 0px 1000px #24143f inset;
+  -webkit-text-fill-color: white;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+div.form-group.row > div.col-sm-12 > button {
+  display: block;
+  margin: 0 auto;
+}
+
+.login-page > .page-header > .row select {
+  padding-left: 2px; 
+  padding-top: 2px;
+}

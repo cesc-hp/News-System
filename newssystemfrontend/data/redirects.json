@@ -1,0 +1,10 @@
+[
+  {
+    "from": "/",
+    "new": "/rundown"
+  },
+  {
+    "from": "/rundown",
+    "new": "/login"
+  }
+]

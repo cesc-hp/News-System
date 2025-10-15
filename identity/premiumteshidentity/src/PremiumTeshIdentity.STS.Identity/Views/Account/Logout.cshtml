@@ -1,0 +1,48 @@
+﻿@using Microsoft.AspNetCore.Mvc.Localization
+@inject IViewLocalizer Localizer
+@model PremiumTeshIdentity.STS.Identity.ViewModels.Account.LogoutViewModel
+@using PremiumTeshIdentity.STS.Identity.Configuration.Interfaces
+@using PremiumTeshIdentity.STS.Identity.Helpers.Localization
+@inject IRootConfiguration RootConfiguration
+
+<div class="login-page">
+     <div class="page-header mt-4">
+        <div class="row justify-content-end">
+                @await Html.PartialAsync("Common/SelectLanguage")
+        </div>
+        <div class="row justify-content-center">
+            <div class="page-header">
+				<h1>@Localizer["Title"]</h1>
+			</div>
+        </div>
+		<div class="row justify-content-center">
+            <p>@Localizer["Message"]</p>
+        </div>
+		<div class="row justify-content-center">
+            <form asp-action="Logout">
+				<input type="hidden" name="logoutId" value="@Model.LogoutId" />
+				<fieldset>
+					<div class="form-group">
+						<button class="btn btn-primary">@Localizer["Yes"]</button>
+					</div>
+				</fieldset>
+			</form>
+        </div>
+    </div> 
+    <div id="particles-js"></div>
+
+    @await Html.PartialAsync("_ValidationSummary")
+</div>
+
+@section scripts
+{
+	<script src="~/js/particles.min.js"></script>
+    <script src="~/js/loadparticles.js"></script>
+    <link href="~/dist/css/particle.css" asp-append-version="true" rel="stylesheet" />
+    <link href="~/dist/css/login.css" asp-append-version="true" rel="stylesheet" />
+}
+
+
+
+
+
